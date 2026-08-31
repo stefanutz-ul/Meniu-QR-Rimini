@@ -22,7 +22,7 @@ body {
 /* HEADER */
 
 .menu-header {
-  background: #181512;
+  background: #611a1a;
   color: #ffffff;
   text-align: center;
   padding: 55px 20px 65px;
@@ -32,7 +32,6 @@ body {
   display: inline-block;
   margin-bottom: 45px;
   padding: 10px 18px;
-  border: 2px solid #ffffff;
   font-size: 20px;
   font-weight: 900;
   text-transform: uppercase;
@@ -225,7 +224,13 @@ body {
   margin: 8px 0 0;
   color: #aaa39a;
 }
-
+.logo-image {
+  width: 260px;
+  max-width: 80vw;
+  height: auto;
+  display: block;
+  margin: 0 auto 35px;
+}
 /* TABLETĂ */
 
 @media (max-width: 850px) {
@@ -249,10 +254,12 @@ body {
   .menu-header h1 {
     font-size: 44px;
     letter-spacing: -2px;
+    color: #ffffff;
   }
 
   .subtitle {
     font-size: 14px;
+    color: #ffffff;
   }
 
   .menu-section {
@@ -316,4 +323,11 @@ body {
   font-weight: 800;
   letter-spacing: 2px;
   text-transform: uppercase;
+}
+
+.product-price {
+  margin: 8px 0 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #611a1a;
 }
