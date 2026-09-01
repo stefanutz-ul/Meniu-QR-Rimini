@@ -40,7 +40,7 @@ const prices: Record<string, string> = {
   "bere-draft.jpg": "11 RON",
   "bere-pilsner.jpg": "11 RON",
   "bere-ursus-retro.jpg": "9 RON",
-  "bere-kozel-premium-0-33.jpg": "11 RON",
+  "bere-kozel-premium-0,33.jpg": "11 RON",
   "bere-peroni-0,33.jpg": "11 RON",
   "bere-peroni-0,5.jpg": "11 RON",
   "bere-peroni-capri-0,33.jpg": "11 RON",
@@ -57,7 +57,7 @@ const prices: Record<string, string> = {
 "mountain-dew-500ml.jpg": "10 RON",
 "mirinda-doza.jpg": "8 RON",
 "mirinda-500ml.jpg": "10 RON",
-"pepsi-doza .jpg": "8 RON",
+"pepsi-doza.jpg": "8 RON",
 "pepsi-500ml.jpg": "10 RON",
 "pepsi-max-500ml.jpg": "10 RON",
 "pepsi-zmeura-500ml.jpg": "10 RON",
@@ -99,6 +99,9 @@ const ingredients: Record<string, string> = {
 
   "clatita-cu-gem-de-fructe-de-padure.jpg":
     "Lapte, ouă, făină, amidon, zahăr vanilinat, gem 50g",
+
+  "papanasi.jpg":
+     "Produs congelat, smântână, dulceață la alegere, topping",
 };
 
 const images = import.meta.glob(
