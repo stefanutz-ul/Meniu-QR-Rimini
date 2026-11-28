@@ -209,7 +209,7 @@ function getCategory(path: string) {
 
 const products: Product[] = Object.entries(images).map(
   ([path, image]) => ({
-    name: formatName(path),
+    name: formatName(path).replace("Hot Griss", "Hot Grill"),
     image,
     category: getCategory(path),
     price: prices[path.split("/").pop() || ""],
