@@ -129,7 +129,7 @@ function formatName(path: string) {
 
 function getCategory(path: string) {
   const name = path.toLowerCase();
-
+  if (name.includes("cartofi-spirala")) return "Cartofi";
   if (name.includes("pizza")) return "Pizza";
 
   if (name.includes("salata")) return "Salate";
@@ -222,6 +222,7 @@ const categoryOrder = [
   "Meniuri",
   "Burgeri",
   "Gyros",
+  "Cartofi",
   "Salate",
   "Desert",
   "Băuturi",
