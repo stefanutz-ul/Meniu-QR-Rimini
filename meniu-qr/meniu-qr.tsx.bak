@@ -67,7 +67,6 @@ export const Route = createFileRoute("/meniu-qr")({
 const products = [
   { name: "Cordon Bleu", category: "grill", image: img0 },
   { name: "Inele de ceapă", category: "extra", image: img1 },
-  { name: "Mici", category: "grill", image: img2 },
   { name: "Nuggets", category: "grill", image: img3 },
   { name: "Coaste de pui", category: "grill", image: img4 },
   { name: "Cașcaval pane", category: "grill", image: img5 },
@@ -78,7 +77,7 @@ const products = [
   { name: "Piept de pui", category: "grill", image: img10 },
   { name: "Burger de pui", category: "burger", image: img11 },
   { name: "Salată Roșii și Castraveți", category: "salate", image: img12 },
-  { name: "Hot Griss", category: "extra", image: img13 },
+  { name: "Hot Grill", category: "extra", image: img13 },
   { name: "Crispy de pui", category: "grill", image: img14 },
   { name: "Pulpă de pui", category: "grill", image: img15 },
   { name: "Pizza O Sole Mio", category: "pizza", image: img16 },

@@ -63,7 +63,8 @@ const prices: Record<string, string> = {
 "pepsi-zmeura-500ml.jpg": "10 RON",
 "prigat-500ml.jpg": "10 RON",
 "aqua-carpatica-flavours.jpg": "8 RON",
-
+"7-up-500ml.jpg": "10 RON",
+"7-up-doza.jpg": "8 RON",
 };
 
 const ingredients: Record<string, string> = {
@@ -105,7 +106,10 @@ const ingredients: Record<string, string> = {
 };
 
 const images = import.meta.glob(
- "./menu-qr-assets/*.{jpg,jpeg,png,webp}",
+  [
+    "./menu-qr-assets/*.{jpg,jpeg,png,webp}",
+    "!./menu-qr-assets/mici.{jpg,jpeg,png,webp}"
+  ],
   {
     eager: true,
     import: "default",
@@ -147,12 +151,15 @@ function getCategory(path: string) {
     name.includes("aripioare") ||
     name.includes("snitel") ||
     name.includes("nuggets") ||
+    name.includes("degetele") ||
     name.includes("cordon") ||
     name.includes("cascaval") ||
     name.includes("coaste") ||
     name.includes("ceafa") ||
     name.includes("mici") ||
-    name.includes("inele")
+    name.includes("ciolan") ||
+    name.includes("inele") ||
+    name.includes("griss")
   ) {
     return "Meniuri";
   }
@@ -171,6 +178,8 @@ function getCategory(path: string) {
     name.includes("pepsi") ||
     name.includes("mirinda") ||
     name.includes("7up") ||
+    name.includes("7-up") ||
+    name.includes("mountain") ||
     name.includes("aqua") ||
     name.includes("prigat") ||
     name.includes("lipton") ||
@@ -206,7 +215,7 @@ const products: Product[] = Object.entries(images).map(
     price: prices[path.split("/").pop() || ""],
     ingredients: ingredients[path.split("/").pop() || ""],
   })
-);
+).filter((product) => product.name.trim().toLowerCase() !== "mici");
 
 const categoryOrder = [
   "Pizza",
@@ -278,6 +287,7 @@ function App() {
               n.includes("pepsi") ||
               n.includes("mirinda") ||
               n.includes("7up") ||
+              n.includes("7 up") ||
               n.includes("mountain") ||
               n.includes("prigat") ||
               n.includes("lipton") ||
